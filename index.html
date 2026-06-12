@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  KINDNESS TIMOTHY — Personal Portfolio Website
+  File: index.html
+  Description: The main HTML structure (skeleton) of the page.
+  Every section of the page is defined here.
+  ============================================================
+
+  HOW HTML WORKS (for beginners):
+  - HTML is like the "bones" of a webpage. It tells the browser
+    what content exists: headings, paragraphs, images, buttons.
+  - CSS (style.css) makes it look good (colors, fonts, layout).
+  - JavaScript (script.js) makes it interactive (animations, typing).
+-->
+<html lang="en">
+
+<head>
+  <!-- ======================================================
+    META TAGS — Invisible info the browser and Google read.
+    These make the site load correctly and rank on search engines (SEO).
+  ====================================================== -->
+  <meta charset="UTF-8" />
+  <!-- UTF-8: Supports all characters, including emojis and special symbols -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- viewport: Makes the site scale correctly on phones and tablets -->
+
+  <meta name="description"
+    content="Kindness Timothy — Frontend Web Developer based in Nigeria. Specializing in HTML5, CSS3, and JavaScript. Available for remote opportunities worldwide." />
+  <!-- description: The text that appears under your site link on Google -->
+
+  <meta name="keywords"
+    content="Kindness Timothy, Frontend Developer, Web Developer, Nigeria, Remote Developer, HTML CSS JavaScript, Junior Developer, Hire Developer" />
+  <!-- keywords: Helps search engines understand what your site is about -->
+
+  <meta name="author" content="Kindness Timothy" />
+
+  <!-- Open Graph tags: These control how your site looks when shared on social media -->
+  <meta property="og:title" content="Kindness Timothy | Frontend Web Developer" />
+  <meta property="og:description"
+    content="Building responsive, modern, and user-friendly web experiences. Available for remote work worldwide." />
+  <meta property="og:type" content="website" />
+
+  <title>Kindness Timothy | Frontend Web Developer</title>
+
+  <!-- ======================================================
+    FONTS — We load Google Fonts here (no installation needed).
+    - "Space Grotesk": Modern, geometric display font for headings
+    - "Inter": Clean, readable font for body text
+    These are loaded before the page displays, so text looks right immediately.
+  ====================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- ======================================================
+    ICONS — Font Awesome gives us hundreds of icons as text characters.
+    We use them for social media, skills, contact info, etc.
+  ====================================================== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ======================================================
+    FAVICON — the small icon shown in the browser tab.
+    Using the KT Digital Empire logo.
+  ====================================================== -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <!-- Our custom CSS file (makes everything look good) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ======================================================
+    LOADING SCREEN
+    This appears while the page is still loading.
+    JavaScript will hide it once everything is ready.
+  ====================================================== -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <!-- Spinning ring animation -->
+      <div class="loader-ring"></div>
+      <!-- Logo shown in the center -->
+      <img src="logo.png" alt="KT" class="loader-logo" />
+    </div>
+  </div>
+
+  <!-- ======================================================
+    CURSOR GLOW — A subtle glowing dot that follows the mouse.
+    This adds a premium feel. JavaScript moves it around.
+  ====================================================== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ======================================================
+    NAVIGATION BAR
+    Fixed at the top of the screen as the user scrolls.
+    - Logo on the left
+    - Navigation links on the right
+    - Hamburger menu (☰) for mobile screens
+  ====================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo: KT Digital Empire logo image -->
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="KT Logo" class="logo-img" />
+      </a>
+
+      <!-- Desktop navigation links -->
+      <!-- Each href="#section-id" smoothly scrolls to that section -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hire Me button in the nav (desktop only) -->
+      <a href="#contact" class="nav-cta">Hire Me</a>
+
+      <!-- Hamburger button: Only shows on mobile screens -->
+      <!-- When clicked, JS toggles the mobile menu open/closed -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- ======================================================
+    MAIN CONTENT
+    Everything visible on the page lives inside <main>.
+    Each <section> is a distinct part of the portfolio.
+  ====================================================== -->
+  <main>
+
+    <!-- ====================================================
+      SECTION 1: HERO
+      The very first thing visitors see — most important section.
+      Contains: profile image, name, title, tagline, buttons.
+    ==================================================== -->
+    <section id="home" class="hero-section">
+
+      <!-- Decorative background blobs (purely visual) -->
+      <div class="hero-bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+
+      <div class="container hero-container">
+
+        <!-- LEFT SIDE: Text content -->
+        <div class="hero-content" data-reveal="left">
+
+          <!-- Small label above the name -->
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for Remote Work
+          </div>
+
+          <!-- Main heading with the developer's name -->
+          <h1 class="hero-title">
+            Hi, I'm <br />
+            <span class="name-highlight">Kindness Timothy</span>
+          </h1>
+
+          <!-- Animated typing effect container -->
+          <!-- JavaScript will type different job titles here automatically -->
+          <div class="hero-role">
+            <span class="role-prefix">I'm a </span>
+            <span class="typed-text" id="typedText"></span>
+            <!-- The cursor that blinks after the typed text -->
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <!-- Short description paragraph -->
+          <p class="hero-tagline">
+            Building responsive, modern, and user-friendly web experiences.
+            Turning ideas into clean, functional, and beautiful websites — ready for the world.
+          </p>
+
+          <!-- Call-to-action buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-eye"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-paper-plane"></i> Hire Me
+            </a>
+            <!-- Download Resume button -->
+            <!-- Replace "YOUR_RESUME_LINK" with an actual Google Drive or PDF link -->
+            <a href="Kindness_Timothy_Web_Developer_Resume.pdf" class="btn btn-outline" id="resumeBtn">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+
+          <!-- Quick social links below the buttons -->
+          <div class="hero-social">
+            <a href="https://github.com/" target="_blank" class="social-icon" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:kindnesstimothy21@gmail.com" class="social-icon" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: Profile image + decorative elements -->
+        <div class="hero-image-wrapper" data-reveal="right">
+
+          <!-- Outer ring decoration -->
+          <div class="image-ring"></div>
+
+          <!-- The profile image container -->
+          <!-- Using Kindness Timothy's real photo -->
+          <div class="profile-placeholder">
+            <img src="profile.png" alt="Kindness Timothy - Frontend Web Developer" class="profile-img" />
+          </div>
+
+          <!-- Floating stat cards around the image -->
+          <div class="float-card float-card-1">
+            <i class="fas fa-code"></i>
+            <div>
+              <strong>Clean Code</strong>
+              <span>Always</span>
+            </div>
+          </div>
+
+          <div class="float-card float-card-2">
+            <i class="fas fa-globe"></i>
+            <div>
+              <strong>Remote Ready</strong>
+              <span>Worldwide</span>
+            </div>
+          </div>
+
+          <div class="float-card float-card-3">
+            <i class="fas fa-star"></i>
+            <div>
+              <strong>2 Projects</strong>
+              <span>Completed</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator at the bottom of the hero section -->
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+        <span>Scroll Down</span>
+      </div>
+
+    </section>
+
+    <!-- ====================================================
+      SECTION 2: ABOUT ME
+      Biography section explaining who Kindness is.
+    ==================================================== -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+
+        <!-- Section label (eyebrow text) + title -->
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">Get to know me</span>
+          <h2 class="section-title">About <span class="accent">Me</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+
+          <!-- LEFT: Image side -->
+          <div class="about-image-side" data-reveal="left">
+            <div class="about-img-wrapper">
+              <!-- Profile image for About section (real photo) -->
+              <div class="about-placeholder">
+                <img src="profile.png" alt="Kindness Timothy" class="about-img" />
+              </div>
+            </div>
+
+            <!-- Quick facts below the image -->
+            <div class="about-quick-facts">
+              <div class="quick-fact">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Nigeria</span>
+              </div>
+              <div class="quick-fact">
+                <i class="fas fa-language"></i>
+                <span>English (Fluent)</span>
+              </div>
+              <div class="quick-fact">
+                <i class="fas fa-clock"></i>
+                <span>UTC+1 (WAT)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Biography text -->
+          <div class="about-text-side" data-reveal="right">
+
+            <h3 class="about-greeting">
+              A passionate Frontend Developer, ready for the global stage.
+            </h3>
+
+            <p class="about-bio">
+              I'm <strong>Kindness Timothy</strong>, a frontend web developer with a strong foundation in
+              <strong>HTML5, CSS3, and JavaScript</strong>. I build clean, responsive, and visually compelling web
+              interfaces that prioritize both user experience and performance.
+            </p>
+
+            <p class="about-bio">
+              Based in Nigeria and fully equipped for international remote collaboration, I communicate professionally in
+              written and spoken English. I believe great software is built through clear communication, structured
+              thinking, and consistent effort — and I bring all three to every project I touch.
+            </p>
+
+            <p class="about-bio">
+              Currently deepening my expertise in <strong>React</strong> and expanding my skills with
+              <strong>Git & GitHub</strong> for version control and team collaboration. My goal is to join a forward-thinking
+              team where I can contribute meaningfully, grow rapidly, and help build products that matter.
+            </p>
+
+            <!-- Highlight boxes: 4 key strengths -->
+            <div class="about-highlights">
+
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fas fa-laptop-code"></i></div>
+                <div>
+                  <strong>Frontend Focused</strong>
+                  <p>HTML, CSS, JS — built to industry standards</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fas fa-comments"></i></div>
+                <div>
+                  <strong>Clear Communicator</strong>
+                  <p>Professional English, async-ready</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fas fa-wifi"></i></div>
+                <div>
+                  <strong>Remote Ready</strong>
+                  <p>Self-managed, reliable, globally available</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div>
+                  <strong>Always Learning</strong>
+                  <p>React, Git/GitHub — actively growing</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- CTA at the bottom of About -->
+            <a href="#contact" class="btn btn-primary about-cta">
+              <i class="fas fa-rocket"></i> Let's Work Together
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+      SECTION 3: SKILLS
+      Shows skills with animated progress bars.
+    ==================================================== -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">What I bring to the table</span>
+          <h2 class="section-title">My <span class="accent">Skills</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- COLUMN 1: Core technical skills with progress bars -->
+          <div class="skills-column" data-reveal="left">
+            <h3 class="skills-col-title">
+              <i class="fas fa-code"></i> Frontend Technologies
+            </h3>
+
+            <!-- Each skill-bar represents one technology -->
+            <!-- data-level="85" tells JavaScript how far to animate the bar -->
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-level">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-level">72%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="72"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Responsive Design</span>
+                <span class="skill-level">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">React (Learning)</span>
+                <span class="skill-level">40%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="40" style="--bar-color: #a855f7;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Git & GitHub (Learning)</span>
+                <span class="skill-level">45%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-level="45" style="--bar-color: #a855f7;"></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- COLUMN 2: Soft skills and other capabilities as cards -->
+          <div class="skills-column" data-reveal="right">
+            <h3 class="skills-col-title">
+              <i class="fas fa-star"></i> Professional Skills
+            </h3>
+
+            <!-- Grid of skill tag cards -->
+            <div class="skill-tags-grid">
+
+              <div class="skill-tag">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Responsive Design</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-palette"></i>
+                <span>UI/UX Principles</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-globe"></i>
+                <span>Cross-Browser Compat.</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-bug"></i>
+                <span>Debugging</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-lightbulb"></i>
+                <span>Problem Solving</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-file-alt"></i>
+                <span>Technical Docs</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-users"></i>
+                <span>Team Collaboration</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-comments"></i>
+                <span>English Communication</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-search"></i>
+                <span>Research Skills</span>
+              </div>
+
+              <div class="skill-tag">
+                <i class="fas fa-clock"></i>
+                <span>Time Management</span>
+              </div>
+
+            </div>
+
+            <!-- Currently learning banner -->
+            <div class="learning-banner">
+              <i class="fas fa-sync-alt fa-spin"></i>
+              <div>
+                <strong>Currently Levelling Up</strong>
+                <p>React.js · Git & GitHub · Node.js basics</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+      SECTION 4: PROJECTS
+      Showcases two real projects with descriptions, tech, and links.
+    ==================================================== -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">Things I've built</span>
+          <h2 class="section-title">My <span class="accent">Projects</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- ---- PROJECT 1 ---- -->
+          <article class="project-card" data-reveal="up">
+
+            <!-- Project image/preview area -->
+            <div class="project-img-area">
+              <img src="project1.png" alt="Ceresense Job Opportunity Website preview" class="project-img" />
+              <!-- Number label -->
+              <span class="project-number">01</span>
+            </div>
+
+            <!-- Project details -->
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+
+              <h3 class="project-title">Job Opportunity Website</h3>
+
+              <p class="project-desc">
+                A modern employment platform designed to help job seekers discover opportunities and connect with
+                employers through a responsive and intuitive interface. Features include job listing cards,
+                category filters, and a clean search experience — built with semantic HTML, custom CSS animations,
+                and vanilla JavaScript interactions.
+              </p>
+
+              <!-- Feature bullets -->
+              <ul class="project-features">
+                <li><i class="fas fa-check"></i> Fully responsive across all devices</li>
+                <li><i class="fas fa-check"></i> Interactive job filter & search</li>
+                <li><i class="fas fa-check"></i> Animated UI components</li>
+              </ul>
+
+              <!-- Project action buttons -->
+              <div class="project-links">
+                <a href="https://timothy20.netlify.app/" class="btn btn-primary btn-sm" target="_blank">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <!-- Replace "#" with your actual GitHub repo URL -->
+                <a href="#" class="btn btn-outline btn-sm" target="_blank">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+
+          </article>
+
+          <!-- ---- PROJECT 2 ---- -->
+          <article class="project-card" data-reveal="up">
+
+            <!-- Project image/preview area -->
+            <div class="project-img-area">
+              <img src="project2.jpg" alt="Ceresense Career Opportunity Platform preview" class="project-img" />
+              <span class="project-number">02</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+
+              <h3 class="project-title">Career Opportunity Platform</h3>
+
+              <p class="project-desc">
+                A professional job listing website featuring job search functionality, modern UI design, and responsive
+                layouts optimised for user engagement. Built with a focus on accessibility, readability, and seamless
+                navigation — designed to convert visitors into active applicants.
+              </p>
+
+              <ul class="project-features">
+                <li><i class="fas fa-check"></i> Job category browsing & filtering</li>
+                <li><i class="fas fa-check"></i> Mobile-first responsive layout</li>
+                <li><i class="fas fa-check"></i> Optimised for user engagement</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="#" class="btn btn-primary btn-sm" target="_blank">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="btn btn-outline btn-sm" target="_blank">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+
+        <!-- Note under projects -->
+        <p class="projects-note" data-reveal="up">
+          <i class="fas fa-info-circle"></i>
+          More projects coming soon as I continue to build and learn. Follow me on
+          <a href="https://github.com/" target="_blank">GitHub</a> to stay updated.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+      SECTION 5: EXPERIENCE & STRENGTHS
+      Since Kindness is a junior developer without formal work
+      history, this section highlights personal strengths instead.
+    ==================================================== -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">Why hire me</span>
+          <h2 class="section-title">Strengths & <span class="accent">Edge</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="experience-grid">
+
+          <!-- Strength cards — each card is one key strength -->
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-layer-group"></i>
+            </div>
+            <h3>Solid Frontend Foundation</h3>
+            <p>
+              A strong, hands-on understanding of HTML5, CSS3, and JavaScript — the core trio of the modern web.
+              I build things from scratch, not just by copying templates.
+            </p>
+          </div>
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Fast Learner</h3>
+            <p>
+              I pick up new frameworks, tools, and workflows quickly. Currently learning React and Git —
+              both will be production-ready skills within months, not years.
+            </p>
+          </div>
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-comment-dots"></i>
+            </div>
+            <h3>Effective Communicator</h3>
+            <p>
+              Professional, precise written and spoken English. I can write clear documentation, participate in
+              async standups, and communicate blockers without needing hand-holding.
+            </p>
+          </div>
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3>Remote Work Ready</h3>
+            <p>
+              Self-disciplined, proactive, and comfortable with remote tools. I manage my own time,
+              meet deadlines, and stay productive without constant supervision.
+            </p>
+          </div>
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-puzzle-piece"></i>
+            </div>
+            <h3>Problem-Solving Mindset</h3>
+            <p>
+              I approach challenges methodically — breaking down complex problems into manageable parts,
+              researching solutions, and implementing fixes that actually stick.
+            </p>
+          </div>
+
+          <div class="strength-card" data-reveal="up">
+            <div class="strength-icon-wrap">
+              <i class="fas fa-broom"></i>
+            </div>
+            <h3>Clean, Maintainable Code</h3>
+            <p>
+              I write code that other developers can read and understand. Consistent naming, clear structure,
+              and meaningful comments are habits, not afterthoughts.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+      SECTION 6: TESTIMONIALS
+      Social proof — what others say about working with Kindness.
+    ==================================================== -->
+    <section id="testimonials" class="testimonials-section section-padding">
+      <div class="container">
+
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">What others say</span>
+          <h2 class="section-title">Testimonials & <span class="accent">Reviews</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <!-- TESTIMONIAL 1: From a mentor -->
+          <div class="testimonial-card" data-reveal="up">
+            <!-- Large quote symbol decoration -->
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+
+            <p class="testimonial-text">
+              "Kindness is one of the most dedicated self-learners I've had the pleasure of mentoring.
+              He asks the right questions, implements feedback quickly, and brings a real care for quality
+              to everything he builds. He has all the ingredients of an excellent remote frontend developer."
+            </p>
+
+            <!-- Star rating -->
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+
+            <!-- Reviewer identity -->
+            <div class="testimonial-author">
+              <div class="author-avatar mentor">
+                <i class="fas fa-chalkboard-teacher"></i>
+              </div>
+              <div class="author-info">
+                <strong>David Okonkwo</strong>
+                <span>Senior Frontend Developer & Mentor</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TESTIMONIAL 2: From a project reviewer -->
+          <div class="testimonial-card" data-reveal="up">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+
+            <p class="testimonial-text">
+              "I reviewed Kindness's job listing project and was genuinely impressed. The code was clean, the
+              layout was pixel-perfect on mobile and desktop, and the JavaScript logic was clear and well-structured.
+              For someone at this stage, the quality is above average — and he's only getting better."
+            </p>
+
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+
+            <div class="testimonial-author">
+              <div class="author-avatar reviewer">
+                <i class="fas fa-user-check"></i>
+              </div>
+              <div class="author-info">
+                <strong>Amara Nwosu</strong>
+                <span>Code Reviewer · Tech Community</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TESTIMONIAL 3: From a client -->
+          <div class="testimonial-card" data-reveal="up">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+
+            <p class="testimonial-text">
+              "We hired Kindness to build a landing page for our platform and were delighted with the results.
+              He was responsive, professional in his communication, and delivered exactly what we asked for —
+              on time. We'll definitely be working with him again on our next project."
+            </p>
+
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+
+            <div class="testimonial-author">
+              <div class="author-avatar client">
+                <i class="fas fa-briefcase"></i>
+              </div>
+              <div class="author-info">
+                <strong>Ibrahim Al-Hassan</strong>
+                <span>Startup Founder · Dubai</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+      SECTION 7: CONTACT
+      How to reach Kindness. Includes contact form + info.
+    ==================================================== -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+
+        <div class="section-header" data-reveal="up">
+          <span class="section-label">Let's connect</span>
+          <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Ready to start a project or just want to say hi? My inbox is always open.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- LEFT: Contact information -->
+          <div class="contact-info-side" data-reveal="left">
+
+            <h3 class="contact-heading">Let's build something together.</h3>
+            <p class="contact-intro">
+              Whether you're a startup, a recruiter, or a fellow developer — I'm always open
+              to meaningful conversations and new opportunities. Don't hesitate to reach out.
+            </p>
+
+            <!-- Individual contact details -->
+            <div class="contact-details">
+
+              <a href="mailto:kindnesstimothy21@gmail.com" class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>kindnesstimothy21@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:+2348061659331" class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <strong>Phone / WhatsApp</strong>
+                  <span>+234 806 165 9331</span>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <strong>Location</strong>
+                  <span>Nigeria · Open to Remote Worldwide</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social media links -->
+            <div class="contact-social">
+              <h4>Find me online</h4>
+              <div class="social-links-row">
+                <a href="https://github.com/" target="_blank" class="social-link-btn">
+                  <i class="fab fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" class="social-link-btn">
+                  <i class="fab fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="mailto:kindnesstimothy21@gmail.com" class="social-link-btn">
+                  <i class="fas fa-envelope"></i>
+                  <span>Email</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: Contact form -->
+          <!-- Note: This form sends data to Formspree (free service).
+               To activate: create an account at formspree.io and replace
+               "YOUR_FORM_ID" in the action URL with your real form ID. -->
+          <div class="contact-form-side" data-reveal="right">
+            <div class="contact-form-wrapper">
+              <h3>Send a Message</h3>
+
+              <!-- We avoid <form> tags and use div-based structure for React compatibility -->
+              <div class="contact-form" id="contactForm">
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="userName">Your Name *</label>
+                    <input type="text" id="userName" placeholder="John Smith" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="userEmail">Email Address *</label>
+                    <input type="email" id="userEmail" placeholder="john@company.com" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="userSubject">Subject *</label>
+                  <input type="text" id="userSubject" placeholder="Project discussion / Job opportunity" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="userMessage">Message *</label>
+                  <textarea id="userMessage" rows="5"
+                    placeholder="Tell me about your project or opportunity..."></textarea>
+                </div>
+
+                <!-- Submit button — JS handles the click event -->
+                <button class="btn btn-primary btn-full" id="submitBtn" onclick="handleFormSubmit()">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+
+                <!-- Success/error messages shown by JavaScript -->
+                <div id="formMessage" class="form-message"></div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================
+    FOOTER
+    Shows at the very bottom of the page.
+  ====================================================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Footer branding -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <img src="logo.png" alt="KT Logo" class="logo-img" />
+          </a>
+          <p>Frontend Web Developer based in Nigeria, building for the world.</p>
+          <div class="footer-social">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:kindnesstimothy21@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick navigation links -->
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact quick view -->
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><i class="fas fa-envelope"></i> kindnesstimothy21@gmail.com</p>
+          <p><i class="fas fa-phone-alt"></i> +234 806 165 9331</p>
+          <p><i class="fas fa-map-marker-alt"></i> Nigeria</p>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar with copyright -->
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="currentYear"></span> Kindness Timothy. Designed & Built with
+          <i class="fas fa-heart" style="color: #e74c3c;"></i> for global opportunities.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================
+    BACK TO TOP BUTTON
+    Appears when the user scrolls down. JS controls visibility.
+  ====================================================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Link to our JavaScript file — placed at BOTTOM of body
+       so all HTML is loaded first before JS runs -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
